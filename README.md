@@ -6,6 +6,16 @@
 
 ![CalmPage Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Original Article View | 2. Paper Reading View |
+| :---: | :---: |
+| ![1. Original Article View](docs/01-overview.png)<br>_Distracting webpage elements before launching CalmPage reader._ | ![2. Paper Reading View](docs/02-action.png)<br>_Extracts main article text, headings, and TOC cleanly._ |
+
+| 3. Dark Slate Paper Theme | 4. Sage Tint + Print/Markdown |
+| :---: | :---: |
+| ![3. Dark Slate Paper Theme](docs/03-controls.png)<br>_High-contrast dark reader mode with serif/sans font & width controls._ | ![4. Sage Tint + Print/Markdown](docs/04-result.png)<br>_Soft sage paper mode with Listen Mode, Markdown copy & Print Studio._ |
+
 ## Overview
 One-click magazine-grade reading view with paper themes, Listen Mode, TOC, and Markdown copy. Built using `Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -57,6 +67,10 @@ content/
   reader_studio.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
